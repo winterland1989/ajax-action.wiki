@@ -4,7 +4,7 @@ buildParam(paramObj)
 Convert an object to a query string, for adding param to url.
 
 ```js
-AH = require('ajaxHelpers.js');
+AH = require('ajax-action');
 
 var param = AH.buildParam({
     uid: 1
